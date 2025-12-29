@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Siddeshwar | Full Stack Java Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --accent: #2563eb;
+            --text-dark: #0f172a;
+            --text-light: #475569;
+            --bg-light: #f8fafc;
+            --border: #e5e7eb;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: linear-gradient(135deg, #eef2ff, #f8fafc);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                         Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text-dark);
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 50px auto;
+            padding: 48px 56px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Header */
+        .header {
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 38px;
+            margin: 0;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .header .role {
+            font-size: 20px;
+            color: var(--accent);
+            margin-top: 6px;
+            font-weight: 600;
+        }
+
+        .contact {
+            margin-top: 14px;
+            font-size: 14px;
+            color: var(--text-light);
+        }
+
+        /* Section styling */
+        section {
+            margin-top: 42px;
+        }
+
+        section h2 {
+            font-size: 20px;
+            margin-bottom: 14px;
+            padding-left: 12px;
+            border-left: 4px solid var(--accent);
+            color: var(--text-dark);
+        }
+
+        p {
+            margin: 10px 0;
+            line-height: 1.7;
+            color: var(--text-light);
+        }
+
+        ul {
+            margin-top: 10px;
+            padding-left: 18px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+            color: var(--text-light);
+        }
+
+        /* Skills grid */
+        .skills li {
+            margin-bottom: 10px;
+        }
+
+        /* Experience */
+        .job {
+            margin-top: 26px;
+        }
+
+        .job-title {
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .job-meta {
+            font-size: 14px;
+            color: #64748b;
+            margin-bottom: 8px;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 13px;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 36px 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Siddeshwar</h1>
+        <div class="role">Full Stack Java Developer</div>
+        <div class="contact">
+            📧 siddeshwar.ptech03@gmail.com &nbsp;&nbsp;|&nbsp;&nbsp;
+            📞 911-711-311 &nbsp;&nbsp;|&nbsp;&nbsp;
+            🔗 linkedin.com/in/yourprofile
+        </div>
+    </div>
+
+    <section>
+        <h2>Professional Summary</h2>
+        <p>
+            Full Stack Java Developer with 6+ years of experience building scalable,
+            secure, and high-performance enterprise applications. Strong expertise
+            in Java, Spring Boot, microservices architecture, REST APIs, cloud-native
+            deployments, and modern frontend frameworks.
+        </p>
+    </section>
+
+    <section>
+        <h2>Core Skills</h2>
+        <ul class="skills">
+            <li><strong>Backend:</strong> Java (8–17), Spring Boot, Spring MVC, Spring Security, Spring Batch</li>
+            <li><strong>Persistence:</strong> Spring Data JPA, Hibernate, JDBC</li>
+            <li><strong>Frontend:</strong> Angular, React, JavaScript, TypeScript, HTML, CSS, Bootstrap</li>
+            <li><strong>APIs:</strong> REST (JSON), SOAP (XML)</li>
+            <li><strong>Databases:</strong> PostgreSQL, Oracle, MySQL, MongoDB</li>
+            <li><strong>Cloud & DevOps:</strong> AWS, Docker, Kubernetes, Jenkins, GitLab CI/CD</li>
+            <li><strong>Messaging:</strong> Apache Kafka, RabbitMQ, ActiveMQ</li>
+            <li><strong>Testing:</strong> JUnit, Mockito, RestAssured, Postman</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Professional Experience</h2>
+
+        <div class="job">
+            <div class="job-title">Full Stack Java Developer — Huntington Bank</div>
+            <div class="job-meta">Columbus, OH | Oct 2022 – Present</div>
+            <ul>
+                <li>Developed secure banking microservices using Java 17 and Spring Boot.</li>
+                <li>Designed REST APIs and implemented OAuth2/JWT-based authentication.</li>
+                <li>Built Angular-based user interfaces for internal banking platforms.</li>
+                <li>Integrated Kafka for event-driven transaction processing.</li>
+                <li>Deployed containerized services on AWS EKS.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-title">Java Full Stack Developer — GE Healthcare</div>
+            <div class="job-meta">Chicago, IL | Sep 2020 – Sep 2022</div>
+            <ul>
+                <li>Built healthcare applications using Java 11 and Spring Boot.</li>
+                <li>Developed RESTful services for patient and clinical workflows.</li>
+                <li>Implemented Spring Security for authentication and authorization.</li>
+                <li>Created Angular dashboards for clinicians.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-title">Java Developer — Nationwide</div>
+            <div class="job-meta">Columbus, OH | Aug 2018 – Aug 2020</div>
+            <ul>
+                <li>Developed backend services using Java 8 and Spring Boot.</li>
+                <li>Implemented batch processing using Spring Batch.</li>
+                <li>Built UI components using React and Bootstrap.</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <p>Bachelor of Engineering in Computer Science — India</p>
+    </section>
+
+    <footer>
+        © 2026 Siddeshwar · Full Stack Java Developer
+    </footer>
+
+</div>
+
+</body>
+</html>
